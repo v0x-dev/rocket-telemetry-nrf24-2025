@@ -1,4 +1,4 @@
-# Rocket Telemetry nRF24 2025
+# Rocket Telemetry nRF24 2024
 
 An Arduino-based telemetry link for educational rocket prototypes. A flight unit samples inertial and barometric sensors, sends the data over nRF24L01, and a ground unit displays or records the received packets.
 
